@@ -7,9 +7,12 @@ int main(){
   cin>>a'
 
   if(a%2==0)
-    cout<<"It is even";
+    cout<<"It is even"<<endl;
   else
-    cout<<"It is odd";
+    cout<<"It is odd"<<endl;
+
+  if(a>0) cout<<"The number is positive"<<endl;
+  else cout<<"The number is negative"<<endl;
 
   return 0;
 }
